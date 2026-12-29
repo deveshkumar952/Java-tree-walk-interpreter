@@ -1,0 +1,36 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output
+bin/
+out/
+build/
+target/
+
+# Eclipse
+.metadata/
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
